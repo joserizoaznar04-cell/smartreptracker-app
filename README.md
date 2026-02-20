@@ -1,4 +1,4 @@
-\\# SmartRepTracker - Mobile App
+# SmartRepTracker - Mobile App
 
 
 
@@ -26,7 +26,7 @@ Cross-platform mobile app for real-time BLE communication with the \\\[TinyML Sq
 
 
 
-\\## 🎥 Demo
+## 🎥 Demo
 
 
 
@@ -34,7 +34,7 @@ Cross-platform mobile app for real-time BLE communication with the \\\[TinyML Sq
 
 
 
-\\\[Watch on LinkedIn, link on the bottom!]
+[Watch on LinkedIn, link on the bottom!]
 
 
 
@@ -42,7 +42,7 @@ Cross-platform mobile app for real-time BLE communication with the \\\[TinyML Sq
 
 
 
-\\## ✨ Features
+## ✨ Features
 
 
 
@@ -50,27 +50,27 @@ Cross-platform mobile app for real-time BLE communication with the \\\[TinyML Sq
 
 
 
-\\- \\\*\\\*Real-time BLE connection\\\*\\\* with ESP32 device
+- \\\*\\\*Real-time BLE connection\\\*\\\* with ESP32 device
 
 
 
-\\- \\\*\\\*Live rep counter\\\*\\\* with animation feedback
+- \\\*\\\*Live rep counter\\\*\\\* with animation feedback
 
 
 
-\\- \\\*\\\*Activity classification\\\*\\\* display (Idle/Squat/Walk/Noise)
+- \\\*\\\*Activity classification\\\*\\\* display (Idle/Squat/Walk/Noise)
 
 
 
-\\- \\\*\\\*Vibration feedback\\\*\\\* on each detected rep
+- \\\*\\\*Vibration feedback\\\*\\\* on each detected rep
 
 
 
-\\- \\\*\\\*Cross-platform\\\*\\\* (Android tested, iOS compatible)
+- \\\*\\\*Cross-platform\\\*\\\* (Android tested, iOS compatible)
 
 
 
-\\- \\\*\\\*Adaptive UI\\\*\\\* with color-coded activity states
+- \\\*\\\*Adaptive UI\\\*\\\* with color-coded activity states
 
 
 
@@ -78,7 +78,7 @@ Cross-platform mobile app for real-time BLE communication with the \\\[TinyML Sq
 
 
 
-\\## 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 
 
@@ -86,19 +86,19 @@ Cross-platform mobile app for real-time BLE communication with the \\\[TinyML Sq
 
 
 
-\\- \\\*\\\*Framework\\\*\\\*: React Native (Expo)
+- \\\*\\\*Framework\\\*\\\*: React Native (Expo)
 
 
 
-\\- \\\*\\\*BLE Library\\\*\\\*: react-native-ble-plx
+- \\\*\\\*BLE Library\\\*\\\*: react-native-ble-plx
 
 
 
-\\- \\\*\\\*Language\\\*\\\*: TypeScript
+- \\\*\\\*Language\\\*\\\*: TypeScript
 
 
 
-\\- \\\*\\\*Platform\\\*\\\*: Android (iOS compatible)
+- \\\*\\\*Platform\\\*\\\*: Android (iOS compatible)
 
 
 
@@ -106,7 +106,7 @@ Cross-platform mobile app for real-time BLE communication with the \\\[TinyML Sq
 
 
 
-\\## 🚀 Quick Start
+## 🚀 Quick Start
 
 
 
@@ -114,7 +114,7 @@ Cross-platform mobile app for real-time BLE communication with the \\\[TinyML Sq
 
 
 
-\\### Prerequisites
+### Prerequisites
 
 
 
@@ -122,15 +122,15 @@ Cross-platform mobile app for real-time BLE communication with the \\\[TinyML Sq
 
 
 
-\\- Node.js 18+
+- Node.js 18+
 
 
 
-\\- Android device with BLE support
+- Android device with BLE support
 
 
 
-\\- \\\[Expo CLI](https://docs.expo.dev/get-started/installation/)
+- \\\[Expo CLI](https://docs.expo.dev/get-started/installation/)
 
 
 
@@ -138,7 +138,7 @@ Cross-platform mobile app for real-time BLE communication with the \\\[TinyML Sq
 
 
 
-\\### Installation
+### Installation
 
 
 
@@ -166,7 +166,7 @@ npm install
 
 
 
-\\### Run on Android
+### Run on Android
 
 
 
@@ -222,7 +222,7 @@ adb reverse tcp:8081 tcp:8081
 
 
 
-\\## 📡 BLE Protocol
+## 📡 BLE Protocol
 
 
 
@@ -242,11 +242,11 @@ Subscribes to:
 
 
 
-\\- `...ab1` - Rep count notifications (uint8)
+- `...ab1` - Rep count notifications (uint8)
 
 
 
-\\- `...ab2` - Activity class notifications (string)
+- `...ab2` - Activity class notifications (string)
 
 
 
@@ -254,7 +254,7 @@ Subscribes to:
 
 
 
-\\## 🎨 UI States
+## 🎨 UI States
 
 
 
@@ -290,7 +290,7 @@ Subscribes to:
 
 
 
-\\## 📂 Project Structure
+## 📂 Project Structure
 
 
 
@@ -322,7 +322,7 @@ android/            # Native Android project (generated)
 
 
 
-\\## 🔧 Configuration
+## 🔧 Configuration
 
 
 
@@ -358,7 +358,7 @@ const CHAR\\\_ACTIVITY\\\_UUID = '12345678-1234-1234-1234-123456789ab2';
 
 
 
-\\## 🐛 Troubleshooting
+## 🐛 Troubleshooting
 
 
 
@@ -366,7 +366,7 @@ const CHAR\\\_ACTIVITY\\\_UUID = '12345678-1234-1234-1234-123456789ab2';
 
 
 
-\\### BLE Connection Issues
+### BLE Connection Issues
 
 
 
@@ -390,7 +390,7 @@ const CHAR\\\_ACTIVITY\\\_UUID = '12345678-1234-1234-1234-123456789ab2';
 
 
 
-\\### Metro Connection Issues
+### Metro Connection Issues
 
 
 
@@ -418,7 +418,7 @@ npx expo start --clear
 
 
 
-\\## 🔗 Related Projects
+## 🔗 Related Projects
 
 
 
@@ -426,7 +426,7 @@ npx expo start --clear
 
 
 
-\\- \\\[Firmware](https://github.com/joserizoaznar04-cell/tinyml-squat-counter) - ESP32 TinyML firmware
+- \\\[Firmware](https://github.com/joserizoaznar04-cell/tinyml-squat-counter) - ESP32 TinyML firmware
 
 
 
@@ -434,7 +434,7 @@ npx expo start --clear
 
 
 
-\\## 📝 License
+## 📝 License
 
 
 
@@ -450,7 +450,7 @@ MIT License
 
 
 
-\\## 🤝 Contributing
+## 🤝 Contributing
 
 
 
@@ -462,19 +462,19 @@ PRs welcome! Potential improvements:
 
 
 
-\\- \\\[ ] iOS testing and optimization
+- \\\[ ] iOS testing and optimization
 
 
 
-\\- \\\[ ] Historical data persistence
+- \\\[ ] Historical data persistence
 
 
 
-\\- \\\[ ] Workout session tracking
+- \\\[ ] Workout session tracking
 
 
 
-\\- \\\[ ] Multi-device support
+- \\\[ ] Multi-device support
 
 
 
@@ -482,7 +482,7 @@ PRs welcome! Potential improvements:
 
 
 
-\\## 📧 Contact
+## 📧 Contact
 
 
 
